@@ -69,7 +69,7 @@ Workflows:
     Import: false
     Type: nmdc:MetatranscriptomeAnnotation
     Git_repo: https://github.com/microbiomedata/mg_annotation
-    Version: v1.2.0
+    Version: v1.2.1
     Collection: workflow_execution_set
     WorkflowExecutionRange: MetatranscriptomeAnnotation
     Inputs:
