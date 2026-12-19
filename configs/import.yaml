@@ -23,7 +23,7 @@ Workflows:
     Import: false
     Type: nmdc:ReadBasedTaxonomyAnalysis
     Git_repo: https://github.com/microbiomedata/ReadbasedAnalysis
-    Version: v1.0.10
+    Version: v1.1.3
     Collection: workflow_execution_set
     WorkflowExecutionRange: ReadBasedTaxonomyAnalysis
     Inputs:
