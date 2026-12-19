@@ -433,7 +433,7 @@ Workflows:
     Enabled: True
     Analyte Category: Metagenome
     Git_repo: https://github.com/microbiomedata/ReadbasedAnalysis
-    Version: v1.1.2
+    Version: v1.1.3
     WDL: ReadbasedAnalysis.wdl
     Collection: workflow_execution_set
     Predecessors:
