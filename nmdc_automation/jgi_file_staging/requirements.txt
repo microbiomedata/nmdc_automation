@@ -9,7 +9,7 @@ comm==0.2.2
 cryptography==36.0.2
 debugpy==1.8.1
 decorator==5.1.1
-dnspython==2.3.0
+dnspython==2.9.2
 executing==2.0.1
 globus-cli==3.13.0
 globus-sdk==3.19.0
