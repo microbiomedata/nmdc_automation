@@ -220,7 +220,7 @@ Workflows:
     Enabled: True
     Analyte Category: Metagenome
     Git_repo: https://github.com/microbiomedata/mg_annotation
-    Version: v1.2.1
+    Version: v1.2.2
     WDL: annotation_full.wdl
     Collection: workflow_execution_set
     Predecessors:
@@ -339,15 +339,18 @@ Workflows:
       - output: virus_summary
         data_object_type: Virus Summary
         description: Virus Summary for {id}
-        name: TSV summary of virus annotation 
+        name: TSV summary of virus annotation
+        optional: true
       - output: plasmid_summary
         data_object_type: Plasmid Summary
         description: Plasmid Summary for {id}
-        name: TSV summary of plasmid annotation 
+        name: TSV summary of plasmid annotation
+        optional: true
       - output: aggregated_class
         data_object_type: GeNomad Aggregated Classification
         description: GeNomad aggregated classification for {id}
         name: TSV of chromosome, plasmid, and virus scores
+        optional: true
 
 
   - Name: MAGs
