@@ -9,7 +9,7 @@ Workflows:
     Inputs:
       - Metagenome Raw Reads
     Workflow_Execution:
-      name: "Read QC for {id}"
+      name: "Read QC for {id}1
       input_read_bases: "{outputs.stats.input_read_bases}"
       input_read_count: "{outputs.stats.input_read_count}"
       output_read_bases: "{outputs.stats.output_read_bases}"
@@ -91,7 +91,7 @@ Workflows:
     Import: false
     Type: nmdc:MetagenomeAnnotation
     Git_repo: https://github.com/microbiomedata/mg_annotation
-    Version: v1.2.1
+    Version: v1.2.2
     Collection: workflow_execution_set
     WorkflowExecutionRange: MetagenomeAnnotation
     Inputs:
